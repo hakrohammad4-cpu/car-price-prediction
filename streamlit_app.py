@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="Car Price Prediction", layout="wide")
 
 # Load model and preprocessor
-model = joblib.load('car_price_xgb_model.pkl (1)')
+model = joblib.load('car_price_xgb_model (1).pkl')
 preprocessor = joblib.load('xgb_preprocessor.pkl')
 
 st.title("🚗 Car Price Prediction App")
@@ -60,5 +60,6 @@ if uploaded_file is not None:
             st.dataframe(top_errors)
         except Exception as e:
             st.error(f"Error in batch prediction: {e}")
+
 
 
